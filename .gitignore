@@ -1,0 +1,5 @@
+# Large cached upstream dumps (re-fetchable from primary sources)
+sources/
+__pycache__/
+*.pyc
+.DS_Store
