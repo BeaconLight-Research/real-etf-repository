@@ -11,7 +11,7 @@ Every exported frame is verified in **exact integer/rational arithmetic** (`pyth
 
 ## Highlights & `grassTab.html` Benchmark
 
-- **69 verified Real ETFs** across **50 distinct `(d, N)` pairs** ($d \in [3, 276]$, $N \in [6, 576]$).
+- **78 verified Real ETFs** across **54 distinct `(d, N)` pairs** ($d \in [3, 341]$, $N \in [6, 576]$).
 - **8 strict improvements over Neil Sloane's `grassTab.html`** (all at $d = 15$, see [`BENCHMARK_VS_GRASSTAB.md`](BENCHMARK_VS_GRASSTAB.md)):
   - **`(15, 36)`** from $O^+(6, 2)$ ($\mathrm{srg}(35, 18, 9, 9)$): $D = 24/25 = 0.960000000000$ vs. Sloane `0.952578254623759` (**`+7.42e-03`**)
   - **`(15, 35)` .. `(15, 31)`**: 1- to 5-vector deletions of `(15, 36)` (**`+8.32e-04` to `+6.24e-03`**)
@@ -25,6 +25,7 @@ Every exported frame is verified in **exact integer/rational arithmetic** (`pyth
 |---|---|---|---|
 | **LJCR $\mathbb{Z}_2^m$ Menón** | Walsh–Hadamard rows indexed by $\mathbb{Z}_2^m$ difference sets & complements ($m=4,6,8$) | `integer_frame` ($\{\pm 1\}^{d \times N}$) | $(6,16), (10,16), (28,64), (36,64), (120,256), (136,256)$ |
 | **Steiner ETFs** | $\mathrm{BIBD}(v_0, k_0, 1)$ ($K_{4t}$ for $t=1..6$, $\mathrm{PG}(d, 2)$ for $d=2,3,4$) + Hadamard $H_{r+1}$ | `integer_frame` ($\{0, \pm 1\}^{d \times N}$) | $(6,16), (7,28), (28,64), (35,120), (66,144), (120,256), (155,496), (190,400), (276,576)$ |
+| **Steiner Naimark Complements** | Naimark complements $(N-d, N)$ of all 9 Steiner ETFs via $M = -(W^T W - r I_N)$ | `seidel_srg` ($M^2 = aM + bI$) | $(10,16), (21,28), (36,64), (78,144), (85,120), (136,256), (210,400), (300,576), (341,496)$ |
 | **Paley($q$)** | $\mathrm{Paley}(q)$ conference SRGs for prime powers $q \equiv 1 \pmod 4$, $5 \le q \le 257$ | `seidel_srg` ($M^2 = q I$) | $(\frac{q+1}{2}, q+1)$ for 32 prime powers ($N \in [6, 258]$) |
 | **Symplectic $\mathrm{Sp}(2m, 2)$** | Non-orthogonality / orthogonality SRGs on $\mathbb{F}_2^{2m} \setminus \{0\}$ ($m=2,3,4$) | `seidel_srg` ($M^2 = aM + bI$) | $(6,16), (10,16), (28,64), (36,64), (120,256), (136,256)$ |
 | **Orthogonal Polar $O^\pm(2m, 2)$** | Singular points of $Q^\pm$ on $\mathbb{F}_2^{2m}$ ($m=3,4$) | `seidel_srg` ($M^2 = aM + bI$) | $(7,28), (21,28), (15,36), (21,36), (35,120), (85,120), (51,136), (85,136)$ |
@@ -38,10 +39,28 @@ Every exported frame is verified in **exact integer/rational arithmetic** (`pyth
 - `etfs/<d>x<N>_<family>.txt` — Normalized column-vector matrices ($d$ rows $\times$ $N$ space-separated columns, `%.17g` precision), ready for `numpy.loadtxt()`.
 - `certificates/<d>x<N>_<family>.json` — Exact integer/rational algebraic certificates (`W` or `M`, `mu_sq_num/den`, `D_num/den`, `a`, `b`, `theta_ker`, `srg_params`).
 - `beats/<d>x<N>_from_<N0>_<family>.txt` — Sub-frames obtained by vector deletion that strictly beat `grassTab.html`.
+- `naimark_complements/` — Full Naimark complement index (`index.json`, `README.md`) across all 69 base ETFs.
 - `scripts/build_real_etf_repo.py` — Deterministic generator + exact verifier + `grassTab.html` benchmark.
+- `scripts/generate_naimark_complements.py` — Deterministic Naimark complement generator & `grassTab.html` checker.
 - `scripts/verify_etfs.py` — Standalone zero-float stdlib-only verifier (`python3 -I -S`).
 - `BENCHMARK_VS_GRASSTAB.md` — Full comparison table against Neil Sloane's `grassTab.html`.
 - `sources/` — Cached primary mathematical tables and references.
+
+---
+
+## Naimark Complementation
+
+Given a Real ETF $F \in \mathbb{R}^{d \times N}$ with unit-norm columns ($FF^T = \frac{N}{d} I_d$), its **Naimark complement** $\widetilde{F} \in \mathbb{R}^{(N-d) \times N}$ is realized by the orthogonal complement $\ker(F)$:
+- Unnormalized Naimark Gram matrix: $\frac{N}{d} I_N - F^T F$ (norm $\sqrt{N/d - 1}$ per vector),
+- Unit-normalized Naimark Gram matrix: $\frac{d}{N-d}\left(\frac{N}{d} I_N - F^T F\right) = \frac{N}{N-d}\left(I_N - \frac{d}{N} F^T F\right)$.
+
+Running `scripts/generate_naimark_complements.py` adds the **9 Steiner Naimark complements** (including 4 new `(d, N)` pairs: `(78, 144)`, `(210, 400)`, `(300, 576)`, `(341, 496)`) as exact `seidel_srg` certificates and verifies that the remaining 60 base ETFs are already paired or self-dual in dimension ($N = 2d$).
+
+**References & Acknowledgment:**
+- M. A. Neumark, *On a representation of additive operator set functions*, C. R. (Doklady) Acad. Sci. URSS (N.S.) **41** (1943), 359–361.
+- D. Han and D. R. Larson, *Frames, bases and group representations*, Mem. Amer. Math. Soc. **147** (2000), no. 697.
+- *Linear and Multilinear Algebra*, Vol. 74, No. 4, pp. 541–547 ([arXiv:2504.09534](https://arxiv.org/abs/2504.09534)).
+- We thank **Emily King** for suggesting Naimark complementation for this repository.
 
 ---
 

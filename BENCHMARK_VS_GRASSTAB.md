@@ -1,6 +1,6 @@
 # Benchmark vs. Neil Sloane's `grassTab.html` (Real Grassmannian Packings, $n=1$)
 
-Compared **50** distinct `(d, N)` Real ETFs (from **69** verified constructions) against **1089** `n=1` rows in live `grassTab.html`.
+Compared **54** distinct `(d, N)` Real ETFs (from **78** verified constructions) against **1089** `n=1` rows in live `grassTab.html`.
 
 ## Strict Beats (`D_etf - D_sloane > 1e-9`): **8**
 

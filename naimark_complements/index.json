@@ -1,0 +1,803 @@
+[
+  {
+    "source_stem": "10x16_ljcr_z2_comp",
+    "d": 10,
+    "N": 16,
+    "complement_d": 6,
+    "complement_stems_in_repo": [
+      "6x16_ljcr_z2",
+      "6x16_sp4_2",
+      "6x16_steiner_k4",
+      "6x16_triangular_t6"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "3/5",
+    "complement_mu_sq": "1/9"
+  },
+  {
+    "source_stem": "10x16_sp4_2",
+    "d": 10,
+    "N": 16,
+    "complement_d": 6,
+    "complement_stems_in_repo": [
+      "6x16_ljcr_z2",
+      "6x16_sp4_2",
+      "6x16_steiner_k4",
+      "6x16_triangular_t6"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "3/5",
+    "complement_mu_sq": "1/9"
+  },
+  {
+    "source_stem": "10x16_triangular_t6",
+    "d": 10,
+    "N": 16,
+    "complement_d": 6,
+    "complement_stems_in_repo": [
+      "6x16_ljcr_z2",
+      "6x16_sp4_2",
+      "6x16_steiner_k4",
+      "6x16_triangular_t6"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "3/5",
+    "complement_mu_sq": "1/9"
+  },
+  {
+    "source_stem": "115x230_paley",
+    "d": 115,
+    "N": 230,
+    "complement_d": 115,
+    "complement_stem": "115x230_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/229"
+  },
+  {
+    "source_stem": "117x234_paley",
+    "d": 117,
+    "N": 234,
+    "complement_d": 117,
+    "complement_stem": "117x234_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/233"
+  },
+  {
+    "source_stem": "120x256_ljcr_z2",
+    "d": 120,
+    "N": 256,
+    "complement_d": 136,
+    "complement_stems_in_repo": [
+      "136x256_ljcr_z2_comp",
+      "136x256_sp8_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "17/15",
+    "complement_mu_sq": "1/289"
+  },
+  {
+    "source_stem": "120x256_sp8_2",
+    "d": 120,
+    "N": 256,
+    "complement_d": 136,
+    "complement_stems_in_repo": [
+      "136x256_ljcr_z2_comp",
+      "136x256_sp8_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "17/15",
+    "complement_mu_sq": "1/289"
+  },
+  {
+    "source_stem": "120x256_steiner_k16",
+    "d": 120,
+    "N": 256,
+    "complement_d": 136,
+    "complement_stem": "136x256_steiner_k16_naimark",
+    "status": "new_construction_existing_dN",
+    "unnormalized_norm_sq": "17/15",
+    "complement_mu_sq": "1/289"
+  },
+  {
+    "source_stem": "121x242_paley",
+    "d": 121,
+    "N": 242,
+    "complement_d": 121,
+    "complement_stem": "121x242_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/241"
+  },
+  {
+    "source_stem": "129x258_paley",
+    "d": 129,
+    "N": 258,
+    "complement_d": 129,
+    "complement_stem": "129x258_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/257"
+  },
+  {
+    "source_stem": "136x256_ljcr_z2_comp",
+    "d": 136,
+    "N": 256,
+    "complement_d": 120,
+    "complement_stems_in_repo": [
+      "120x256_ljcr_z2",
+      "120x256_sp8_2",
+      "120x256_steiner_k16"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "15/17",
+    "complement_mu_sq": "1/225"
+  },
+  {
+    "source_stem": "136x256_sp8_2",
+    "d": 136,
+    "N": 256,
+    "complement_d": 120,
+    "complement_stems_in_repo": [
+      "120x256_ljcr_z2",
+      "120x256_sp8_2",
+      "120x256_steiner_k16"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "15/17",
+    "complement_mu_sq": "1/225"
+  },
+  {
+    "source_stem": "13x26_oa_5_3",
+    "d": 13,
+    "N": 26,
+    "complement_d": 13,
+    "complement_stem": "13x26_oa_5_3",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/25"
+  },
+  {
+    "source_stem": "13x26_paley",
+    "d": 13,
+    "N": 26,
+    "complement_d": 13,
+    "complement_stem": "13x26_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/25"
+  },
+  {
+    "source_stem": "155x496_steiner_pg4_2",
+    "d": 155,
+    "N": 496,
+    "complement_d": 341,
+    "complement_stem": "341x496_steiner_pg4_2_naimark",
+    "status": "new_dN_pair",
+    "unnormalized_norm_sq": "11/5",
+    "complement_mu_sq": "1/1089"
+  },
+  {
+    "source_stem": "15x30_paley",
+    "d": 15,
+    "N": 30,
+    "complement_d": 15,
+    "complement_stem": "15x30_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/29"
+  },
+  {
+    "source_stem": "15x36_o_plus_6_2",
+    "d": 15,
+    "N": 36,
+    "complement_d": 21,
+    "complement_stems_in_repo": [
+      "21x36_o_plus_6_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "7/5",
+    "complement_mu_sq": "1/49"
+  },
+  {
+    "source_stem": "190x400_steiner_k20",
+    "d": 190,
+    "N": 400,
+    "complement_d": 210,
+    "complement_stem": "210x400_steiner_k20_naimark",
+    "status": "new_dN_pair",
+    "unnormalized_norm_sq": "21/19",
+    "complement_mu_sq": "1/441"
+  },
+  {
+    "source_stem": "19x38_paley",
+    "d": 19,
+    "N": 38,
+    "complement_d": 19,
+    "complement_stem": "19x38_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/37"
+  },
+  {
+    "source_stem": "21x28_o_minus_6_2",
+    "d": 21,
+    "N": 28,
+    "complement_d": 7,
+    "complement_stems_in_repo": [
+      "7x28_o_minus_6_2",
+      "7x28_steiner_pg2_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "1/3",
+    "complement_mu_sq": "1/9"
+  },
+  {
+    "source_stem": "21x36_o_plus_6_2",
+    "d": 21,
+    "N": 36,
+    "complement_d": 15,
+    "complement_stems_in_repo": [
+      "15x36_o_plus_6_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "5/7",
+    "complement_mu_sq": "1/25"
+  },
+  {
+    "source_stem": "21x42_paley",
+    "d": 21,
+    "N": 42,
+    "complement_d": 21,
+    "complement_stem": "21x42_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/41"
+  },
+  {
+    "source_stem": "25x50_oa_7_4",
+    "d": 25,
+    "N": 50,
+    "complement_d": 25,
+    "complement_stem": "25x50_oa_7_4",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/49"
+  },
+  {
+    "source_stem": "25x50_paley",
+    "d": 25,
+    "N": 50,
+    "complement_d": 25,
+    "complement_stem": "25x50_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/49"
+  },
+  {
+    "source_stem": "276x576_steiner_k24",
+    "d": 276,
+    "N": 576,
+    "complement_d": 300,
+    "complement_stem": "300x576_steiner_k24_naimark",
+    "status": "new_dN_pair",
+    "unnormalized_norm_sq": "25/23",
+    "complement_mu_sq": "1/625"
+  },
+  {
+    "source_stem": "27x54_paley",
+    "d": 27,
+    "N": 54,
+    "complement_d": 27,
+    "complement_stem": "27x54_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/53"
+  },
+  {
+    "source_stem": "28x64_ljcr_z2",
+    "d": 28,
+    "N": 64,
+    "complement_d": 36,
+    "complement_stems_in_repo": [
+      "36x64_ljcr_z2_comp",
+      "36x64_sp6_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "9/7",
+    "complement_mu_sq": "1/81"
+  },
+  {
+    "source_stem": "28x64_sp6_2",
+    "d": 28,
+    "N": 64,
+    "complement_d": 36,
+    "complement_stems_in_repo": [
+      "36x64_ljcr_z2_comp",
+      "36x64_sp6_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "9/7",
+    "complement_mu_sq": "1/81"
+  },
+  {
+    "source_stem": "28x64_steiner_k8",
+    "d": 28,
+    "N": 64,
+    "complement_d": 36,
+    "complement_stem": "36x64_steiner_k8_naimark",
+    "status": "new_construction_existing_dN",
+    "unnormalized_norm_sq": "9/7",
+    "complement_mu_sq": "1/81"
+  },
+  {
+    "source_stem": "31x62_paley",
+    "d": 31,
+    "N": 62,
+    "complement_d": 31,
+    "complement_stem": "31x62_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/61"
+  },
+  {
+    "source_stem": "35x120_o_minus_8_2",
+    "d": 35,
+    "N": 120,
+    "complement_d": 85,
+    "complement_stems_in_repo": [
+      "85x120_o_minus_8_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "17/7",
+    "complement_mu_sq": "1/289"
+  },
+  {
+    "source_stem": "35x120_steiner_pg3_2",
+    "d": 35,
+    "N": 120,
+    "complement_d": 85,
+    "complement_stem": "85x120_steiner_pg3_2_naimark",
+    "status": "new_construction_existing_dN",
+    "unnormalized_norm_sq": "17/7",
+    "complement_mu_sq": "1/289"
+  },
+  {
+    "source_stem": "36x64_ljcr_z2_comp",
+    "d": 36,
+    "N": 64,
+    "complement_d": 28,
+    "complement_stems_in_repo": [
+      "28x64_ljcr_z2",
+      "28x64_sp6_2",
+      "28x64_steiner_k8"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "7/9",
+    "complement_mu_sq": "1/49"
+  },
+  {
+    "source_stem": "36x64_sp6_2",
+    "d": 36,
+    "N": 64,
+    "complement_d": 28,
+    "complement_stems_in_repo": [
+      "28x64_ljcr_z2",
+      "28x64_sp6_2",
+      "28x64_steiner_k8"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "7/9",
+    "complement_mu_sq": "1/49"
+  },
+  {
+    "source_stem": "37x74_paley",
+    "d": 37,
+    "N": 74,
+    "complement_d": 37,
+    "complement_stem": "37x74_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/73"
+  },
+  {
+    "source_stem": "3x6_paley",
+    "d": 3,
+    "N": 6,
+    "complement_d": 3,
+    "complement_stem": "3x6_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/5"
+  },
+  {
+    "source_stem": "41x82_oa_9_5",
+    "d": 41,
+    "N": 82,
+    "complement_d": 41,
+    "complement_stem": "41x82_oa_9_5",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/81"
+  },
+  {
+    "source_stem": "41x82_paley",
+    "d": 41,
+    "N": 82,
+    "complement_d": 41,
+    "complement_stem": "41x82_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/81"
+  },
+  {
+    "source_stem": "45x90_paley",
+    "d": 45,
+    "N": 90,
+    "complement_d": 45,
+    "complement_stem": "45x90_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/89"
+  },
+  {
+    "source_stem": "49x98_paley",
+    "d": 49,
+    "N": 98,
+    "complement_d": 49,
+    "complement_stem": "49x98_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/97"
+  },
+  {
+    "source_stem": "51x102_paley",
+    "d": 51,
+    "N": 102,
+    "complement_d": 51,
+    "complement_stem": "51x102_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/101"
+  },
+  {
+    "source_stem": "51x136_o_plus_8_2",
+    "d": 51,
+    "N": 136,
+    "complement_d": 85,
+    "complement_stems_in_repo": [
+      "85x136_o_plus_8_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "5/3",
+    "complement_mu_sq": "1/225"
+  },
+  {
+    "source_stem": "55x110_paley",
+    "d": 55,
+    "N": 110,
+    "complement_d": 55,
+    "complement_stem": "55x110_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/109"
+  },
+  {
+    "source_stem": "57x114_paley",
+    "d": 57,
+    "N": 114,
+    "complement_d": 57,
+    "complement_stem": "57x114_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/113"
+  },
+  {
+    "source_stem": "5x10_oa_3_2",
+    "d": 5,
+    "N": 10,
+    "complement_d": 5,
+    "complement_stem": "5x10_oa_3_2",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/9"
+  },
+  {
+    "source_stem": "5x10_paley",
+    "d": 5,
+    "N": 10,
+    "complement_d": 5,
+    "complement_stem": "5x10_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/9"
+  },
+  {
+    "source_stem": "61x122_oa_11_6",
+    "d": 61,
+    "N": 122,
+    "complement_d": 61,
+    "complement_stem": "61x122_oa_11_6",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/121"
+  },
+  {
+    "source_stem": "61x122_paley",
+    "d": 61,
+    "N": 122,
+    "complement_d": 61,
+    "complement_stem": "61x122_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/121"
+  },
+  {
+    "source_stem": "63x126_paley",
+    "d": 63,
+    "N": 126,
+    "complement_d": 63,
+    "complement_stem": "63x126_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/125"
+  },
+  {
+    "source_stem": "66x144_steiner_k12",
+    "d": 66,
+    "N": 144,
+    "complement_d": 78,
+    "complement_stem": "78x144_steiner_k12_naimark",
+    "status": "new_dN_pair",
+    "unnormalized_norm_sq": "13/11",
+    "complement_mu_sq": "1/169"
+  },
+  {
+    "source_stem": "69x138_paley",
+    "d": 69,
+    "N": 138,
+    "complement_d": 69,
+    "complement_stem": "69x138_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/137"
+  },
+  {
+    "source_stem": "6x16_ljcr_z2",
+    "d": 6,
+    "N": 16,
+    "complement_d": 10,
+    "complement_stems_in_repo": [
+      "10x16_ljcr_z2_comp",
+      "10x16_sp4_2",
+      "10x16_triangular_t6"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "5/3",
+    "complement_mu_sq": "1/25"
+  },
+  {
+    "source_stem": "6x16_sp4_2",
+    "d": 6,
+    "N": 16,
+    "complement_d": 10,
+    "complement_stems_in_repo": [
+      "10x16_ljcr_z2_comp",
+      "10x16_sp4_2",
+      "10x16_triangular_t6"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "5/3",
+    "complement_mu_sq": "1/25"
+  },
+  {
+    "source_stem": "6x16_steiner_k4",
+    "d": 6,
+    "N": 16,
+    "complement_d": 10,
+    "complement_stem": "10x16_steiner_k4_naimark",
+    "status": "new_construction_existing_dN",
+    "unnormalized_norm_sq": "5/3",
+    "complement_mu_sq": "1/25"
+  },
+  {
+    "source_stem": "6x16_triangular_t6",
+    "d": 6,
+    "N": 16,
+    "complement_d": 10,
+    "complement_stems_in_repo": [
+      "10x16_ljcr_z2_comp",
+      "10x16_sp4_2",
+      "10x16_triangular_t6"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "5/3",
+    "complement_mu_sq": "1/25"
+  },
+  {
+    "source_stem": "75x150_paley",
+    "d": 75,
+    "N": 150,
+    "complement_d": 75,
+    "complement_stem": "75x150_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/149"
+  },
+  {
+    "source_stem": "79x158_paley",
+    "d": 79,
+    "N": 158,
+    "complement_d": 79,
+    "complement_stem": "79x158_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/157"
+  },
+  {
+    "source_stem": "7x14_paley",
+    "d": 7,
+    "N": 14,
+    "complement_d": 7,
+    "complement_stem": "7x14_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/13"
+  },
+  {
+    "source_stem": "7x28_o_minus_6_2",
+    "d": 7,
+    "N": 28,
+    "complement_d": 21,
+    "complement_stems_in_repo": [
+      "21x28_o_minus_6_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "3",
+    "complement_mu_sq": "1/81"
+  },
+  {
+    "source_stem": "7x28_steiner_pg2_2",
+    "d": 7,
+    "N": 28,
+    "complement_d": 21,
+    "complement_stem": "21x28_steiner_pg2_2_naimark",
+    "status": "new_construction_existing_dN",
+    "unnormalized_norm_sq": "3",
+    "complement_mu_sq": "1/81"
+  },
+  {
+    "source_stem": "85x120_o_minus_8_2",
+    "d": 85,
+    "N": 120,
+    "complement_d": 35,
+    "complement_stems_in_repo": [
+      "35x120_o_minus_8_2",
+      "35x120_steiner_pg3_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "7/17",
+    "complement_mu_sq": "1/49"
+  },
+  {
+    "source_stem": "85x136_o_plus_8_2",
+    "d": 85,
+    "N": 136,
+    "complement_d": 51,
+    "complement_stems_in_repo": [
+      "51x136_o_plus_8_2"
+    ],
+    "status": "already_in_repo_paired",
+    "unnormalized_norm_sq": "3/5",
+    "complement_mu_sq": "1/81"
+  },
+  {
+    "source_stem": "85x170_oa_13_7",
+    "d": 85,
+    "N": 170,
+    "complement_d": 85,
+    "complement_stem": "85x170_oa_13_7",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/169"
+  },
+  {
+    "source_stem": "85x170_paley",
+    "d": 85,
+    "N": 170,
+    "complement_d": 85,
+    "complement_stem": "85x170_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/169"
+  },
+  {
+    "source_stem": "87x174_paley",
+    "d": 87,
+    "N": 174,
+    "complement_d": 87,
+    "complement_stem": "87x174_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/173"
+  },
+  {
+    "source_stem": "91x182_paley",
+    "d": 91,
+    "N": 182,
+    "complement_d": 91,
+    "complement_stem": "91x182_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/181"
+  },
+  {
+    "source_stem": "97x194_paley",
+    "d": 97,
+    "N": 194,
+    "complement_d": 97,
+    "complement_stem": "97x194_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/193"
+  },
+  {
+    "source_stem": "99x198_paley",
+    "d": 99,
+    "N": 198,
+    "complement_d": 99,
+    "complement_stem": "99x198_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/197"
+  },
+  {
+    "source_stem": "9x18_paley",
+    "d": 9,
+    "N": 18,
+    "complement_d": 9,
+    "complement_stem": "9x18_paley",
+    "status": "self_dual_dimension_conference",
+    "note": "N = 2d; Naimark complement Seidel matrix is -M",
+    "unnormalized_norm_sq": "1",
+    "complement_mu_sq": "1/17"
+  }
+]
